@@ -4,8 +4,8 @@
 
 2.adb connect 127.0.0.1:7555
 
-3.adb kill-server
-   没有报错，即成功
+3.adb kill-server//没有报错，即成功
+
 4. adb start-server
    
 5. adb devices 
