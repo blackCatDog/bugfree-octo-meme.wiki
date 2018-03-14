@@ -90,3 +90,7 @@ git add -A ：是上面两个功能的合集（git add --all的缩写）
 2. git push -u origin master:master 
 
 提交到Git仓库。这里master为我自己的分支的名称，实际应用中，你要改成自己的分支的名称
+
+dlib android项目的编译
+ndk r14b 下载dlib android库  下载opencv opencv-3.2.0-android-sdk  native文件放入thirdparty
+执行 ndk-build -j 2 编译成功
