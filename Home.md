@@ -91,6 +91,14 @@ git add -A ：是上面两个功能的合集（git add --all的缩写）
 
 提交到Git仓库。这里master为我自己的分支的名称，实际应用中，你要改成自己的分支的名称
 
+git reset --hard FETCH_HEAD   解决冲突
+1.将本地的冲突文件冲掉，不仅需要reset到MERGE-HEAD或者HEAD,还需要--hard。没有后面的hard，不会冲掉本地工作区。只会冲掉stage区。
+
+git fetch --all
+git reset --hard origin/master
+git pull
+本地文件删掉   从服务器拉取文件
+
 dlib android项目的编译
 ndk r14b 下载dlib android库  下载opencv opencv-3.2.0-android-sdk  native文件放入thirdparty
 执行 ndk-build -j 2 编译成功
