@@ -102,3 +102,6 @@ git pull
 dlib android项目的编译
 ndk r14b 下载dlib android库  下载opencv opencv-3.2.0-android-sdk  native文件放入thirdparty
 执行 ndk-build -j 2 编译成功
+
+keyhash   获取
+keytool -exportcert -alias solitaire -keystore /Users/apple/unityProject/solitaire_collection/unity/user.keystore  | openssl sha1 -binary | openssl base64
