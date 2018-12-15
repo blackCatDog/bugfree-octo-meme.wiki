@@ -98,6 +98,8 @@ git fetch --all
 git reset --hard origin/master
 git pull
 本地文件删掉   从服务器拉取文件
+Git 强制推送方法（一般不建议使用）
+git push -u origin master -f
 
 dlib android项目的编译
 ndk r14b 下载dlib android库  下载opencv opencv-3.2.0-android-sdk  native文件放入thirdparty
