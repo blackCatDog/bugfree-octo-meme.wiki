@@ -11,7 +11,7 @@ mac adb kill-server && adb devices
    
 5.  adb devices 
 
-Git使用总结
+# Git使用总结
 1.下载代码到本地
 1.1指定存储文件路径
 
@@ -108,7 +108,7 @@ ndk r14b 下载dlib android库  下载opencv opencv-3.2.0-android-sdk  native文
 keyhash   获取
 keytool -exportcert -alias solitaire -keystore /Users/apple/unityProject/solitaire_collection/unity/user.keystore  | openssl sha1 -binary | openssl base64
 
-屏幕尺寸：
+# 屏幕尺寸：
 
 1	1920x1080 (16：9)	28.9	↓
 
@@ -136,11 +136,10 @@ keytool -exportcert -alias solitaire -keystore /Users/apple/unityProject/solitai
 
 13	2160x1080 (18:9)	1.3	↑
 
-
+# 如果要获取从1970年1月1日至当前时间所经过的毫秒数
 在.Net下DateTime.Ticks获得的是个long型的时间整数，具体表示是至0001 年 1 月 1 日午夜 12:00:00 以来所经过时间以100纳秒的数字。转换为秒为Ticks/10000000，转换为毫秒Ticks/10000。
 
-如果要获取从1970年1月1日至当前时间所经过的毫秒数
-# //获取当前Ticks
+//获取当前Ticks
 long currentTicks=DateTime.Now.Ticks;
 DateTime dtFrom = new DateTime(1970, 1, 1, 0, 0, 0, 0);
 long currentMillis = (currentTicks - dtFrom.Ticks) / 10000;
