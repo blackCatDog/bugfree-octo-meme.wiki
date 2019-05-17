@@ -1,4 +1,4 @@
-在AndroidStudio的Android Monitors里面看不到mumu模拟器的话，按如下操作试试：
+# 在AndroidStudio的Android Monitors里面看不到mumu模拟器的话，按如下操作试试：
 如下操作是在已经打开了网易mumu的基础上
 mac adb kill-server && adb devices
 1. 打开as自带的Terminal   adb   devices  看看能不能看到   如果没有，再进行第二部
@@ -140,8 +140,7 @@ keytool -exportcert -alias solitaire -keystore /Users/apple/unityProject/solitai
 在.Net下DateTime.Ticks获得的是个long型的时间整数，具体表示是至0001 年 1 月 1 日午夜 12:00:00 以来所经过时间以100纳秒的数字。转换为秒为Ticks/10000000，转换为毫秒Ticks/10000。
 
 如果要获取从1970年1月1日至当前时间所经过的毫秒数
-
-//获取当前Ticks
+# //获取当前Ticks
 long currentTicks=DateTime.Now.Ticks;
 DateTime dtFrom = new DateTime(1970, 1, 1, 0, 0, 0, 0);
 long currentMillis = (currentTicks - dtFrom.Ticks) / 10000;
