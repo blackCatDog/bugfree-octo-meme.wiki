@@ -141,8 +141,11 @@ keytool -exportcert -alias solitaire -keystore /Users/apple/unityProject/solitai
 
 `//获取当前Ticks
 long currentTicks=DateTime.Now.Ticks;
+
 DateTime dtFrom = new DateTime(1970, 1, 1, 0, 0, 0, 0);
-long currentMillis = (currentTicks - dtFrom.Ticks) / 10000;`
+
+long currentMillis = (currentTicks - dtFrom.Ticks) / 10000;
+`
 
 1秒 = 1000毫秒
 
