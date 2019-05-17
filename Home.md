@@ -135,3 +135,19 @@ keytool -exportcert -alias solitaire -keystore /Users/apple/unityProject/solitai
 12	2040x1080 (17:9)	1.3	↑
 
 13	2160x1080 (18:9)	1.3	↑
+
+
+在.Net下DateTime.Ticks获得的是个long型的时间整数，具体表示是至0001 年 1 月 1 日午夜 12:00:00 以来所经过时间以100纳秒的数字。转换为秒为Ticks/10000000，转换为毫秒Ticks/10000。
+
+如果要获取从1970年1月1日至当前时间所经过的毫秒数
+
+//获取当前Ticks
+long currentTicks=DateTime.Now.Ticks;
+DateTime dtFrom = new DateTime(1970, 1, 1, 0, 0, 0, 0);
+long currentMillis = (currentTicks - dtFrom.Ticks) / 10000;
+
+1秒 = 1000毫秒
+
+1毫秒 = 1000微妙
+
+1微秒 = 1000纳秒
