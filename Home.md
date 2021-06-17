@@ -151,3 +151,52 @@ long currentMillis = (currentTicks - dtFrom.Ticks) / 10000;
 1毫秒 = 1000微妙
 
 1微秒 = 1000纳秒
+
+List 转换为 String数组
+List<String> list = new ArrayList<String>();    
+list.add("a");    
+list.add("b");    
+String[] arr = list.toArray(new String[list.size()]);    
+String 数组转换为 List
+String[] arr = new String[] {"c", "d"};  
+List<String> list = Arrays.asList(arr);  //此集合无法操作添加元素
+List<String> list1 = new ArrayList<String>(list); //此集合可操作元素
+Scene scene = SceneManager.GetActiveScene ();
+当前场景: scene.name
+这里做一下简单的翻译和解释：
+
+Time.timeScale会影响Unity3d和时间有关的东西，比如FixUpdate。
+当Time.timeScale = 0时，FixUpdate不执行，Update和LateUpdate会执行，但是Time.deltaTime是0；
+
+如果你在Coroutine里使用到了yield return new WaitForSeconds方法，当Time.scaleTime为0的时候，很遗憾，Coroutine的时间不会累加，因为WaitForSeconds是和timeScale挂钩的。
+
+所以当我们需要使用真实时间的时候，我们可以这样：
+
+    public class WaitForSecondsRealtime : CustomYieldInstruction
+    {
+        private float waitTime;
+
+        public override bool keepWaiting
+        {
+            get
+            {
+                return Time.realtimeSinceStartup < waitTime;
+            }
+        }
+
+        public WaitForSecondsRealtime(float time)
+        {
+            waitTime = Time.realtimeSinceStartup + time;
+        }
+    }
+这边继承了CustomYieldInstruction这个类来实现自定义Coroutine
+
+然后在我们的代码出进行更换：
+
+//yield return new WaitForSeconds(5f);
+yield return new WaitForSecondsRealtime(5f);
+当然我们这帮码农的时间很宝贵要用来打打Dota和LOL，所以我们可能只有几个地方要换一下或者我们压根不想写这个自定义Coroutine，那我们可以在你的Coroutine代码里这样写：
+
+float endPauseTime = Time.realtimeSinceStartup + waitTime;
+yield return new WaitWhile(() => Time.realtimeSinceStartup < endPauseTime);
+Time.unscaledDeltaTime
