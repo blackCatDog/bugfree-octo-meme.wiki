@@ -199,4 +199,9 @@ yield return new WaitForSecondsRealtime(5f);
 
 float endPauseTime = Time.realtimeSinceStartup + waitTime;
 yield return new WaitWhile(() => Time.realtimeSinceStartup < endPauseTime);
+
 Time.unscaledDeltaTime
+
+android studio   export https_proxy=127.0.0.1:1087
+
+搭建vps：bash <(curl -s -L https://git.io/v2ray.sh)
