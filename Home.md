@@ -205,3 +205,7 @@ Time.unscaledDeltaTime
 android studio   export https_proxy=127.0.0.1:1087
 
 搭建vps：bash <(curl -s -L https://git.io/v2ray.sh)
+
+编译调试ios设备  浏览器
+https://blog.csdn.net/Mcky_Love/article/details/80847520
+https://www.jianshu.com/p/e4e3dedfe36b
