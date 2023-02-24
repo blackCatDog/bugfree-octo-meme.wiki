@@ -209,3 +209,6 @@ android studio   export https_proxy=127.0.0.1:1087
 编译调试ios设备  浏览器
 https://blog.csdn.net/Mcky_Love/article/details/80847520
 https://www.jianshu.com/p/e4e3dedfe36b
+
+c#删除对象中重复元素
+https://codedefault.com/s/linq-remove-duplicates-in-the-list-in-csharp-application
